@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>盘算隐私政策</title>
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif; background: #f6f4ef; color: #1f1b16; line-height: 1.75; }
+    main { max-width: 840px; margin: 0 auto; padding: 48px 22px 72px; }
+    article { background: #fff; border: 1px solid rgba(31, 27, 22, 0.10); border-radius: 24px; padding: 34px; box-shadow: 0 18px 52px rgba(31, 27, 22, 0.07); }
+    h1 { margin: 0 0 8px; font-size: 34px; letter-spacing: -0.02em; }
+    h2 { margin-top: 32px; font-size: 21px; }
+    p, li { font-size: 16px; }
+    .meta { color: #8b857c; }
+    a { color: #1fae6b; }
+    a.back { display: inline-block; margin-bottom: 18px; color: #1fae6b; text-decoration: none; font-weight: 700; }
+    .hi { background: #def4e5; border-radius: 12px; padding: 14px 16px; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="/terms">服务条款 →</a>
+    <article>
+      <h1>盘算隐私政策</h1>
+      <p class="meta">生效日期：2026 年 6 月 7 日<br>开发者：张凯<br>联系方式：huakay@163.com</p>
+
+      <p>本隐私政策说明「盘算」如何处理你的信息。盘算是一款通过拍照识别食物、估算热量与营养、并记录饮食与体重的 iOS App。</p>
+
+      <h2>1. 我们处理的信息</h2>
+      <p>盘算不提供账号系统、登录注册、云同步、社交关系、广告投放或第三方数据分析。</p>
+      <p><strong>仅保存在你设备本地的信息：</strong></p>
+      <ul>
+        <li>饮食记录：食物名称、估算重量、热量、蛋白质 / 碳水 / 脂肪、餐次、时间。</li>
+        <li>体重记录、每日热量预算与减重计划。</li>
+        <li>个人偏好：昵称、头像、常用食物、AI 使用次数等。</li>
+      </ul>
+      <p><strong>为实现 AI 识别需要上传的信息：</strong>你主动拍摄或从相册选择的食物照片（详见第 2 条）。</p>
+
+      <h2>2. 食物照片的上传与 AI 识别（重点）</h2>
+      <div class="hi">
+      <p>当你使用「拍照 / 相册识别」时，所选照片会经我们的服务器代理，上传至第三方 AI 服务（<strong>阿里云百炼 · 通义千问视觉模型 DashScope</strong>）进行食物与热量识别。</p>
+      </div>
+      <ul>
+        <li>上传仅用于本次识别。识别完成后，我们的服务端<strong>不持久化保存</strong>你的原始照片；照片仅在你的设备本地保存，用于记录展示。</li>
+        <li>服务器代理日志只记录请求标识、餐次、图片类型与大小、耗时等<strong>非个人可识别</strong>信息，不记录照片内容，也不记录你的身份。</li>
+        <li>如果你不希望上传照片，可改用 App 内「手动记录」，全程不上传任何图片。</li>
+      </ul>
+
+      <h2>3. 相机与相册权限</h2>
+      <p>拍照识别需要相机权限；从相册选择需要相册权限。盘算只处理你主动拍摄 / 选择的那一张照片，不会读取或上传你相册中的其他照片。</p>
+
+      <h2>4. 数据存储方式</h2>
+      <p>你的计划、饮食、体重、偏好等数据优先保存在设备本地；自定义头像与食物照片保存在 App 的本地目录。当前版本不提供云端同步，除上述「食物照片用于识别」外，不会主动上传你的数据。</p>
+
+      <h2>5. 第三方服务</h2>
+      <ul>
+        <li><strong>阿里云函数计算（FC）</strong>：托管我们的服务器代理。</li>
+        <li><strong>阿里云百炼 / DashScope（通义千问视觉模型）</strong>：对你上传的食物照片进行识别。</li>
+      </ul>
+      <p>上述服务对数据的处理受其各自条款约束。我们不会将你的数据用于广告、用户画像、出售或与数据经纪商共享。</p>
+
+      <h2>6. 数据共享</h2>
+      <p>除为实现 AI 识别而将照片传输给上述第三方外，盘算不会向任何第三方出售、出租或共享你的个人信息。为遵守适用法律法规，或排查你主动反馈的问题时，可能需要处理你主动提供的相关信息。</p>
+
+      <h2>7. 数据删除</h2>
+      <p>你可以在 App 内「我的 → 清空本地数据」删除本机全部记录与照片；也可以在 iOS 系统中删除 App，系统会一并删除 App 的本地数据。</p>
+
+      <h2>8. 儿童隐私</h2>
+      <p>盘算不是面向儿童的产品。若你是未成年人，请在监护人同意和指导下使用。</p>
+
+      <h2>9. 健康与医疗免责</h2>
+      <p>盘算提供的热量与营养数字均为 AI 估算，仅供参考，<strong>不构成医疗、诊断或营养建议</strong>。如有健康状况，请咨询医生或注册营养师。</p>
+
+      <h2>10. 政策更新</h2>
+      <p>我们可能会根据产品功能或法律要求更新本隐私政策。若发生重要变化，我们会在 App 或本页面中提供更新说明。</p>
+
+      <h2>11. 联系我们</h2>
+      <p>如你对本隐私政策或数据处理方式有疑问，请联系：<a href="mailto:huakay@163.com">huakay@163.com</a>。</p>
+    </article>
+  </main>
+</body>
+</html>
